@@ -1,0 +1,31 @@
+{
+  "itemGroup.modnami": "Modnami",
+
+  "block.modnami.tenebrite_ore": "Tenebrite Ore",
+  "block.modnami.solarite_ore": "Solarite Ore",
+
+  "item.modnami.raw_tenebrite": "Raw Tenebrite",
+  "item.modnami.tenebrite_ingot": "Tenebrite Ingot",
+  "item.modnami.raw_solarite": "Raw Solarite",
+  "item.modnami.solarite_ingot": "Solarite Ingot",
+
+  "item.modnami.tenebrite_sword": "Tenebrite Sword",
+  "item.modnami.tenebrite_pickaxe": "Tenebrite Pickaxe",
+  "item.modnami.tenebrite_axe": "Tenebrite Axe",
+  "item.modnami.tenebrite_shovel": "Tenebrite Shovel",
+  "item.modnami.tenebrite_hoe": "Tenebrite Hoe",
+  "item.modnami.tenebrite_helmet": "Tenebrite Helmet",
+  "item.modnami.tenebrite_chestplate": "Tenebrite Chestplate",
+  "item.modnami.tenebrite_leggings": "Tenebrite Leggings",
+  "item.modnami.tenebrite_boots": "Tenebrite Boots",
+
+  "item.modnami.solarite_sword": "Solarite Sword",
+  "item.modnami.solarite_pickaxe": "Solarite Pickaxe",
+  "item.modnami.solarite_axe": "Solarite Axe",
+  "item.modnami.solarite_shovel": "Solarite Shovel",
+  "item.modnami.solarite_hoe": "Solarite Hoe",
+  "item.modnami.solarite_helmet": "Solarite Helmet",
+  "item.modnami.solarite_chestplate": "Solarite Chestplate",
+  "item.modnami.solarite_leggings": "Solarite Leggings",
+  "item.modnami.solarite_boots": "Solarite Boots"
+}

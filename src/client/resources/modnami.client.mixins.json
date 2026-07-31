@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.modnami.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ModnamiClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

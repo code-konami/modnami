@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.modnami.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ModnamiMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

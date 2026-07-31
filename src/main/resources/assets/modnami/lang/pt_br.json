@@ -1,0 +1,31 @@
+{
+  "itemGroup.modnami": "Modnami",
+
+  "block.modnami.tenebrite_ore": "Minério de Tenebrite",
+  "block.modnami.solarite_ore": "Minério de Solarite",
+
+  "item.modnami.raw_tenebrite": "Tenebrite Bruta",
+  "item.modnami.tenebrite_ingot": "Lingote de Tenebrite",
+  "item.modnami.raw_solarite": "Solarite Bruta",
+  "item.modnami.solarite_ingot": "Lingote de Solarite",
+
+  "item.modnami.tenebrite_sword": "Espada de Tenebrite",
+  "item.modnami.tenebrite_pickaxe": "Picareta de Tenebrite",
+  "item.modnami.tenebrite_axe": "Machado de Tenebrite",
+  "item.modnami.tenebrite_shovel": "Pá de Tenebrite",
+  "item.modnami.tenebrite_hoe": "Enxada de Tenebrite",
+  "item.modnami.tenebrite_helmet": "Capacete de Tenebrite",
+  "item.modnami.tenebrite_chestplate": "Peitoral de Tenebrite",
+  "item.modnami.tenebrite_leggings": "Calças de Tenebrite",
+  "item.modnami.tenebrite_boots": "Botas de Tenebrite",
+
+  "item.modnami.solarite_sword": "Espada de Solarite",
+  "item.modnami.solarite_pickaxe": "Picareta de Solarite",
+  "item.modnami.solarite_axe": "Machado de Solarite",
+  "item.modnami.solarite_shovel": "Pá de Solarite",
+  "item.modnami.solarite_hoe": "Enxada de Solarite",
+  "item.modnami.solarite_helmet": "Capacete de Solarite",
+  "item.modnami.solarite_chestplate": "Peitoral de Solarite",
+  "item.modnami.solarite_leggings": "Calças de Solarite",
+  "item.modnami.solarite_boots": "Botas de Solarite"
+}
